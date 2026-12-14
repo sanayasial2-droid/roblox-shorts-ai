@@ -1,0 +1,19 @@
+# Python & Env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/.venv/
+.env
+*.db
+*.db-*
+
+# Generated Media & Exports
+backend/data/
+!backend/data/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
